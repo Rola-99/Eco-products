@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Bamboo Toothbrush Set",
+    "price": 12.99,
+    "description": "100% biodegradable bamboo handles with BPA-free nylon bristles.",
+    "category": "personal-care",
+    "thumbnail": "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=500",
+    "eco_features": ["Biodegradable", "Plastic-free"]
+  },
+  {
+    "id": 2,
+    "title": "Reusable Glass Coffee Cup",
+    "price": 24.50,
+    "description": "Durable borosilicate glass cup with a thermal silicone sleeve.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500",
+    "eco_features": ["Reusable", "Recyclable"]
+  },
+  {
+    "id": 3,
+    "title": "Organic Cotton Tote Bag",
+    "price": 15.00,
+    "description": "Heavy-duty tote made from 100% certified organic cotton.",
+    "category": "accessories",
+    "thumbnail": "https://images.unsplash.com/photo-1591348113529-6ad114aff1bf?w=500",
+    "eco_features": ["Organic", "Fair-trade"]
+  },
+  {
+    "id": 4,
+    "title": "Stainless Steel Straw Kit",
+    "price": 9.99,
+    "description": "Set of 4 reusable straws with a cleaning brush and linen pouch.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1574633912128-4f86d6396417?w=500",
+    "eco_features": ["Zero Waste", "BPA Free"]
+  },
+  {
+    "id": 5,
+    "title": "Natural Loofah Sponge",
+    "price": 7.50,
+    "description": "Plant-based exfoliating body scrubber, fully compostable.",
+    "category": "personal-care",
+    "thumbnail": "https://images.unsplash.com/photo-1610427926131-0009c91f1dfb?w=500",
+    "eco_features": ["Compostable", "Natural"]
+  },
+  {
+    "id": 6,
+    "title": "Solar Powered Power Bank",
+    "price": 45.00,
+    "description": "High-capacity portable charger that recharges via sunlight.",
+    "category": "gadgets",
+    "thumbnail": "https://images.unsplash.com/photo-1617788131756-9b5610702755?w=500",
+    "eco_features": ["Renewable Energy"]
+  },
+  {
+    "id": 7,
+    "title": "Recycled Paper Notebook",
+    "price": 11.00,
+    "description": "Eco-friendly notebook made from 100% post-consumer waste.",
+    "category": "stationery",
+    "thumbnail": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=500",
+    "eco_features": ["Recycled Content"]
+  },
+  {
+    "id": 8,
+    "title": "Beeswax Food Wraps",
+    "price": 18.00,
+    "description": "Sustainable alternative to plastic wrap for food storage.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1611250101889-400508643b9d?w=500",
+    "eco_features": ["Plastic-free", "Reusable"]
+  },
+  {
+    "id": 9,
+    "title": "Cork Yoga Mat",
+    "price": 65.00,
+    "description": "Non-slip yoga mat made from natural cork and recycled rubber.",
+    "category": "lifestyle",
+    "thumbnail": "https://images.unsplash.com/photo-1599447421416-3414500d18a5?w=500",
+    "eco_features": ["Sustainable", "Natural"]
+  },
+  {
+    "id": 10,
+    "title": "Eco-friendly Scented Candle",
+    "price": 22.00,
+    "description": "Soy wax candle with essential oils in a reusable glass jar.",
+    "category": "home-decor",
+    "thumbnail": "https://images.unsplash.com/photo-1603006905003-be475563bc59?w=500",
+    "eco_features": ["Vegan", "Clean Burning"]
+  },
+  {
+    "id": 11,
+    "title": "Wooden Hair Brush",
+    "price": 14.00,
+    "description": "Sustainably sourced beechwood brush with natural bristles.",
+    "category": "personal-care",
+    "thumbnail": "https://images.unsplash.com/photo-1590159746766-7f45c85032d9?w=500",
+    "eco_features": ["Biodegradable"]
+  },
+  {
+    "id": 12,
+    "title": "Reusable Mesh Produce Bags",
+    "price": 13.50,
+    "description": "Washable cotton bags for buying fruits and vegetables.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1604176354204-9268737828e4?w=500",
+    "eco_features": ["Zero Waste"]
+  },
+  {
+    "id": 13,
+    "title": "Bamboo Cutlery Set",
+    "price": 16.00,
+    "description": "Portable travel set including spoon, fork, knife, and chopsticks.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1584346133934-a3afd2a33c4c?w=500",
+    "eco_features": ["Sustainable", "Plastic-free"]
+  },
+  {
+    "id": 14,
+    "title": "Recycled Glass Flower Vase",
+    "price": 28.00,
+    "description": "Hand-blown vase made from 100% recycled glass bottles.",
+    "category": "home-decor",
+    "thumbnail": "https://images.unsplash.com/photo-1581783898377-1c85bf937427?w=500",
+    "eco_features": ["Recycled Material"]
+  },
+  {
+    "id": 15,
+    "title": "Natural Solid Shampoo Bar",
+    "price": 14.50,
+    "description": "Zero-waste shampoo bar that lasts as long as 3 plastic bottles.",
+    "category": "personal-care",
+    "thumbnail": "https://images.unsplash.com/photo-1601612620952-264310317b8c?w=500",
+    "eco_features": ["Water-less", "Plastic-free"]
+  },
+  {
+    "id": 16,
+    "title": "Organic Wool Dryer Balls",
+    "price": 19.99,
+    "description": "Natural alternative to chemical fabric softeners for laundry.",
+    "category": "home-decor",
+    "thumbnail": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=500",
+    "eco_features": ["Non-toxic", "Reusable"]
+  },
+  {
+    "id": 17,
+    "title": "Eco-friendly Phone Case",
+    "price": 29.00,
+    "description": "Compostable phone case made from plant-based materials.",
+    "category": "accessories",
+    "thumbnail": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500",
+    "eco_features": ["Compostable"]
+  },
+  {
+    "id": 18,
+    "title": "Hemp Shower Curtain",
+    "price": 42.00,
+    "description": "Naturally mold-resistant curtain made from sustainable hemp fiber.",
+    "category": "home-decor",
+    "thumbnail": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=500",
+    "eco_features": ["Natural", "Durable"]
+  },
+  {
+    "id": 19,
+    "title": "Rechargeable LED Lantern",
+    "price": 35.00,
+    "description": "Energy-efficient lantern for camping or emergency use.",
+    "category": "gadgets",
+    "thumbnail": "https://images.unsplash.com/photo-1533630675540-36e780447167?w=500",
+    "eco_features": ["Energy Saving"]
+  },
+  {
+    "id": 20,
+    "title": "Fair Trade Coffee Beans",
+    "price": 19.50,
+    "description": "Organic, shade-grown coffee sourced through fair trade practices.",
+    "category": "kitchenware",
+    "thumbnail": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500",
+    "eco_features": ["Organic", "Fair Trade"]
+  }
+]
